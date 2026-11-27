@@ -89,9 +89,6 @@ uint32_t startTime;  // For FPS indicator
 // INITIALIZATION -- runs once at startup ----------------------------------
 void setup(void) {
   Serial.begin(115200);
-  tft.writecommand(TFT_MADCTL);
-  delay(10);
-  tft.writedata(TFT_MAD_MX | TFT_MAD_MV );
   //while (!Serial);
   Serial.println("Starting");
 
@@ -111,9 +108,7 @@ void setup(void) {
   // Initialise TFT
   Serial.println("Initialising displays");
   tft.init();
-  // tft.setRotation(1);
-  
-  // tft.invertDisplay(0);
+
 #ifdef USE_DMA
   tft.initDMA();
 #endif

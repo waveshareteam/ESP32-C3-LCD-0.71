@@ -56,9 +56,9 @@ void setup()
     disp_drv.draw_buf = &draw_buf;
     lv_disp_drv_register( &disp_drv );
 
-    LV_IMG_DECLARE(A3);
+    LV_IMG_DECLARE(img_A3);
     lv_obj_t *logo_img = lv_img_create(lv_scr_act());
-    lv_img_set_src(logo_img,&A3);
+    lv_img_set_src(logo_img,&img_A3);
     lv_obj_center(logo_img);
     lv_obj_align(logo_img, LV_ALIGN_LEFT_MID, 0, 0);
     // lv_gif_set_src(logo_img, &logob);
